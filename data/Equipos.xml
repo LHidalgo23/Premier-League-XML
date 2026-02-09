@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<equipos>
+    <equipo>
+        <codigo>ARS</codigo>
+        <nombre>Arsenal</nombre>
+        <estadio>Emirates Stadium</estadio>
+        <partidosJugados>3</partidosJugados>
+        <partidosGanados>0</partidosGanados>
+        <partidosEmpatados>2</partidosEmpatados>
+        <partidosPerdidos>1</partidosPerdidos>
+        <golesFavor>4</golesFavor>
+        <golesContra>7</golesContra>
+        <diferenciaGoles>-3</diferenciaGoles>
+        <puntos>2</puntos>
+    </equipo>
+    <equipo>
+        <codigo>MCI</codigo>
+        <nombre>Manchester City</nombre>
+        <estadio>Etihad Stadium</estadio>
+        <partidosJugados>3</partidosJugados>
+        <partidosGanados>0</partidosGanados>
+        <partidosEmpatados>0</partidosEmpatados>
+        <partidosPerdidos>3</partidosPerdidos>
+        <golesFavor>4</golesFavor>
+        <golesContra>11</golesContra>
+        <diferenciaGoles>-7</diferenciaGoles>
+        <puntos>0</puntos>
+    </equipo>
+    <equipo>
+        <codigo>LIV</codigo>
+        <nombre>Liverpool</nombre>
+        <estadio>Anfield</estadio>
+        <partidosJugados>4</partidosJugados>
+        <partidosGanados>2</partidosGanados>
+        <partidosEmpatados>0</partidosEmpatados>
+        <partidosPerdidos>2</partidosPerdidos>
+        <golesFavor>6</golesFavor>
+        <golesContra>6</golesContra>
+        <diferenciaGoles>0</diferenciaGoles>
+        <puntos>6</puntos>
+    </equipo>
+    <equipo>
+        <codigo>CHE</codigo>
+        <nombre>Chelsea</nombre>
+        <estadio>Stamford Bridge</estadio>
+        <partidosJugados>4</partidosJugados>
+        <partidosGanados>2</partidosGanados>
+        <partidosEmpatados>1</partidosEmpatados>
+        <partidosPerdidos>1</partidosPerdidos>
+        <golesFavor>12</golesFavor>
+        <golesContra>11</golesContra>
+        <diferenciaGoles>1</diferenciaGoles>
+        <puntos>7</puntos>
+    </equipo>
+    <equipo>
+        <codigo>MUN</codigo>
+        <nombre>Manchester United</nombre>
+        <estadio>Old Trafford</estadio>
+        <partidosJugados>4</partidosJugados>
+        <partidosGanados>0</partidosGanados>
+        <partidosEmpatados>0</partidosEmpatados>
+        <partidosPerdidos>4</partidosPerdidos>
+        <golesFavor>5</golesFavor>
+        <golesContra>13</golesContra>
+        <diferenciaGoles>-8</diferenciaGoles>
+        <puntos>0</puntos>
+    </equipo>
+    <equipo>
+        <codigo>AV</codigo>
+        <nombre>Aston Villa</nombre>
+        <estadio>Villa Park</estadio>
+        <partidosJugados>4</partidosJugados>
+        <partidosGanados>0</partidosGanados>
+        <partidosEmpatados>2</partidosEmpatados>
+        <partidosPerdidos>2</partidosPerdidos>
+        <golesFavor>6</golesFavor>
+        <golesContra>9</golesContra>
+        <diferenciaGoles>-3</diferenciaGoles>
+        <puntos>2</puntos>
+    </equipo>
+    <equipo>
+        <codigo>NEW</codigo>
+        <nombre>Newcastle United</nombre>
+        <estadio>St. James’ Park</estadio>
+        <partidosJugados>4</partidosJugados>
+        <partidosGanados>0</partidosGanados>
+        <partidosEmpatados>1</partidosEmpatados>
+        <partidosPerdidos>3</partidosPerdidos>
+        <golesFavor>4</golesFavor>
+        <golesContra>12</golesContra>
+        <diferenciaGoles>-8</diferenciaGoles>
+        <puntos>1</puntos>
+    </equipo>
+    <equipo>
+        <codigo>BRE</codigo>
+        <nombre>Brentford</nombre>
+        <estadio>Gtech Community Stadium</estadio>
+        <partidosJugados>4</partidosJugados>
+        <partidosGanados>1</partidosGanados>
+        <partidosEmpatados>1</partidosEmpatados>
+        <partidosPerdidos>2</partidosPerdidos>
+        <golesFavor>13</golesFavor>
+        <golesContra>13</golesContra>
+        <diferenciaGoles>0</diferenciaGoles>
+        <puntos>4</puntos>
+    </equipo>
+    <equipo>
+        <codigo>BHA</codigo>
+        <nombre>Brighton  Hove Albion</nombre>
+        <estadio>American Express Community Stadium</estadio>
+        <partidosJugados>4</partidosJugados>
+        <partidosGanados>2</partidosGanados>
+        <partidosEmpatados>2</partidosEmpatados>
+        <partidosPerdidos>0</partidosPerdidos>
+        <golesFavor>16</golesFavor>
+        <golesContra>8</golesContra>
+        <diferenciaGoles>8</diferenciaGoles>
+        <puntos>8</puntos>
+    </equipo>
+    <equipo>
+        <codigo>CPC</codigo>
+        <nombre>Crystal Palace</nombre>
+        <estadio>Selhurst Park</estadio>
+        <partidosJugados>4</partidosJugados>
+        <partidosGanados>2</partidosGanados>
+        <partidosEmpatados>0</partidosEmpatados>
+        <partidosPerdidos>2</partidosPerdidos>
+        <golesFavor>5</golesFavor>
+        <golesContra>11</golesContra>
+        <diferenciaGoles>-6</diferenciaGoles>
+        <puntos>6</puntos>
+    </equipo>
+    <equipo>
+        <codigo>EVE</codigo>
+        <nombre>Everton</nombre>
+        <estadio>Goodison Park</estadio>
+        <partidosJugados>4</partidosJugados>
+        <partidosGanados>4</partidosGanados>
+        <partidosEmpatados>0</partidosEmpatados>
+        <partidosPerdidos>0</partidosPerdidos>
+        <golesFavor>15</golesFavor>
+        <golesContra>6</golesContra>
+        <diferenciaGoles>9</diferenciaGoles>
+        <puntos>12</puntos>
+    </equipo>
+    <equipo>
+        <codigo>FUL</codigo>
+        <nombre>Fulham</nombre>
+        <estadio>Cottage</estadio>
+        <partidosJugados>4</partidosJugados>
+        <partidosGanados>2</partidosGanados>
+        <partidosEmpatados>1</partidosEmpatados>
+        <partidosPerdidos>1</partidosPerdidos>
+        <golesFavor>8</golesFavor>
+        <golesContra>8</golesContra>
+        <diferenciaGoles>0</diferenciaGoles>
+        <puntos>7</puntos>
+    </equipo>
+    <equipo>
+        <codigo>SUN</codigo>
+        <nombre>Sunderland</nombre>
+        <estadio>Stadium of Light</estadio>
+        <partidosJugados>3</partidosJugados>
+        <partidosGanados>1</partidosGanados>
+        <partidosEmpatados>1</partidosEmpatados>
+        <partidosPerdidos>1</partidosPerdidos>
+        <golesFavor>5</golesFavor>
+        <golesContra>3</golesContra>
+        <diferenciaGoles>2</diferenciaGoles>
+        <puntos>4</puntos>
+    </equipo>
+    <equipo>
+        <codigo>BOU</codigo>
+        <nombre>Bournemouth</nombre>
+        <estadio>Vitality Stadium</estadio>
+        <partidosJugados>3</partidosJugados>
+        <partidosGanados>2</partidosGanados>
+        <partidosEmpatados>0</partidosEmpatados>
+        <partidosPerdidos>1</partidosPerdidos>
+        <golesFavor>8</golesFavor>
+        <golesContra>7</golesContra>
+        <diferenciaGoles>1</diferenciaGoles>
+        <puntos>6</puntos>
+    </equipo>
+    <equipo>
+        <codigo>WOL</codigo>
+        <nombre>Wolverhampton Wanderers</nombre>
+        <estadio>Molineux Stadium</estadio>
+        <partidosJugados>4</partidosJugados>
+        <partidosGanados>2</partidosGanados>
+        <partidosEmpatados>0</partidosEmpatados>
+        <partidosPerdidos>2</partidosPerdidos>
+        <golesFavor>11</golesFavor>
+        <golesContra>10</golesContra>
+        <diferenciaGoles>1</diferenciaGoles>
+        <puntos>6</puntos>
+    </equipo>
+    <equipo>
+        <codigo>WHU</codigo>
+        <nombre>West Ham United</nombre>
+        <estadio>London Stadium</estadio>
+        <partidosJugados>3</partidosJugados>
+        <partidosGanados>3</partidosGanados>
+        <partidosEmpatados>0</partidosEmpatados>
+        <partidosPerdidos>0</partidosPerdidos>
+        <golesFavor>10</golesFavor>
+        <golesContra>3</golesContra>
+        <diferenciaGoles>7</diferenciaGoles>
+        <puntos>9</puntos>
+    </equipo>
+    <equipo>
+        <codigo>LEE</codigo>
+        <nombre>Leeds United</nombre>
+        <estadio>Elland Road</estadio>
+        <partidosJugados>4</partidosJugados>
+        <partidosGanados>2</partidosGanados>
+        <partidosEmpatados>2</partidosEmpatados>
+        <partidosPerdidos>0</partidosPerdidos>
+        <golesFavor>13</golesFavor>
+        <golesContra>8</golesContra>
+        <diferenciaGoles>5</diferenciaGoles>
+        <puntos>8</puntos>
+    </equipo>
+    <equipo>
+        <codigo>BUR</codigo>
+        <nombre>Burnley</nombre>
+        <estadio>Turf Moor</estadio>
+        <partidosJugados>3</partidosJugados>
+        <partidosGanados>1</partidosGanados>
+        <partidosEmpatados>0</partidosEmpatados>
+        <partidosPerdidos>2</partidosPerdidos>
+        <golesFavor>6</golesFavor>
+        <golesContra>7</golesContra>
+        <diferenciaGoles>-1</diferenciaGoles>
+        <puntos>3</puntos>
+    </equipo>
+    <equipo>
+        <codigo>WBA</codigo>
+        <nombre>West Bromwich Albion</nombre>
+        <estadio>The Hawthorns</estadio>
+        <partidosJugados>4</partidosJugados>
+        <partidosGanados>2</partidosGanados>
+        <partidosEmpatados>1</partidosEmpatados>
+        <partidosPerdidos>1</partidosPerdidos>
+        <golesFavor>11</golesFavor>
+        <golesContra>9</golesContra>
+        <diferenciaGoles>2</diferenciaGoles>
+        <puntos>7</puntos>
+    </equipo>
+</equipos>

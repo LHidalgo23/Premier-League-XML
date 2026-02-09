@@ -1,0 +1,14 @@
+<temporada>
+    <nombre>Champions League</nombre>
+
+    <reglas>
+        <puntosVictoria>3</puntosVictoria>
+        <puntosEmpate>1</puntosEmpate>
+        <puntosDerrota>0</puntosDerrota>
+    </reglas>
+
+    <referencias>
+        <archivoEquipos>Equipos.xml</archivoEquipos>
+        <archivoPartidos>Partidos.xml</archivoPartidos>
+    </referencias>
+</temporada>
